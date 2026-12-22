@@ -1,0 +1,12 @@
+# Reels auto-scheduling rules (Metricool brand 9169529, Instagram)
+
+- Slots: every day at 09:00, 12:00, 15:00, 18:00, 21:00, timezone Asia/Riyadh (5 reels a day, every 3 hours).
+- Slot number n: n = (days since 2026-12-23) * 5 + slot position (0 = 09:00 ... 4 = 21:00).
+- Reel for slot n: `reels.json` → order[n % len(order)]. Cycle = n // len(order) (cycle 0 = first pass).
+- Video URL: https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/<file>
+- Post: Instagram REEL, showReelOnFeed true, autoPublish true, isAiGenerated true (false only for sahabi-hudhafa),
+  text = caption. From cycle 1 on, rewrite only the FIRST line of the caption as a new hook with the same meaning
+  (keep the rest and the hashtags), so repeated reels don't carry identical captions.
+- Keep the next 72 hours filled: list scheduled posts in Metricool, schedule only slots that have no post yet,
+  never a slot in the past, never two posts in one slot. Already scheduled by hand: 2026-12-23 09:00 → 2026-12-25 21:00 (n = 0..14).
+- No background music, ever (do not set audioConfiguration).
