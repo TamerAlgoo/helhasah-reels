@@ -10,6 +10,9 @@
 - Keep the next 72 hours filled: list scheduled posts in Metricool, schedule only slots that have no post yet,
   never a slot in the past, never two posts in one slot. Already scheduled by hand: 2026-12-23 09:00 → 2026-12-25 21:00 (n = 0..14).
 - Product reels (id starting with `raff-`, `"product": true`): also send `firstCommentText` = the entry's `first_comment`
-  (the link to the free tools). Added 2026-12-23 at n = 17, 22, 27, ... 52 (one a day at 15:00 from 2026-12-26); order now has 90 reels.
+  (the link to the free tools).
+- 2026-12-23 the order was rebuilt (n = 0..14 unchanged): from 2026-12-26 one story episode a day in 3 parts
+  (`episode_part`: 09:00 part 1, 12:00 part 2, 18:00 part 3), the product reels at 15:00, a regular Short at 21:00.
+  Order now has 120 reels (82 Shorts + 8 products + 30 episode parts).
   New reels later: append at the end only (never insert before a slot already scheduled).
 - No background music, ever (do not set audioConfiguration).
