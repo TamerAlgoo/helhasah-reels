@@ -9,4 +9,7 @@
   (keep the rest and the hashtags), so repeated reels don't carry identical captions.
 - Keep the next 72 hours filled: list scheduled posts in Metricool, schedule only slots that have no post yet,
   never a slot in the past, never two posts in one slot. Already scheduled by hand: 2026-12-23 09:00 → 2026-12-25 21:00 (n = 0..14).
+- Product reels (id starting with `raff-`, `"product": true`): also send `firstCommentText` = the entry's `first_comment`
+  (the link to the free tools). Added 2026-12-23 at n = 17, 22, 27, ... 52 (one a day at 15:00 from 2026-12-26); order now has 90 reels.
+  New reels later: append at the end only (never insert before a slot already scheduled).
 - No background music, ever (do not set audioConfiguration).
