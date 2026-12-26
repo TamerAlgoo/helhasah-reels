@@ -6,7 +6,13 @@
    "17:00",
    "21:00"
   ],
-  "order": "reels.json"
+  "order": "reels.json",
+  "posted_first": [
+   "full-closet",
+   "meal-plan",
+   "big-task-start"
+  ],
+  "repeat": false
  },
  "long": {
   "start": "2026-12-28",
@@ -163,6 +169,7 @@
      "تجارة"
     ]
    }
-  ]
+  ],
+  "repeat": false
  }
 }

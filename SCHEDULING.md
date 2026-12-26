@@ -20,15 +20,17 @@
 
 # YouTube (same Metricool brand 9169529, YouTube channel connected; asked 2026-12-26)
 - Shorts: 3 a day at 13:00, 17:00, 21:00 Asia/Riyadh from 2026-12-27. Slot m = (days since 2026-12-27) * 3 + slot position
-  (0 = 13:00, 1 = 17:00, 2 = 21:00); video = reels.json order[m % len(order)] (same order and files as Instagram).
+  (0 = 13:00, 1 = 17:00, 2 = 21:00); seq = reels.json order without the ids in youtube.json shorts.posted_first
+  (posted early, on 2026-12-26 at 16:00/18:00/21:00); video = seq[m]. NO repeat on YouTube (the user asked to post
+  everything once "until it ends"): when m >= len(seq) leave the slot empty, until new entries are appended to reels.json.
   Post: providers youtube, youtubeData {"type":"short","privacy":"public","madeForKids":false,"isAiGeneratedContent":true,
   "category":"HOWTO_STYLE","title": <first caption line, max 92 chars> + " #Shorts","tags":[hashtags without #]},
   text = the caption without "#reels", plus "#Shorts". Product reels: put their `first_comment` line in the text (YouTube has no first comment here).
   From cycle 1 on, rewrite the title's hook like on Instagram. autoPublish true, draft false, media = the raw URL of the file.
 - Long videos: `youtube.json` → long.order, one every Monday and Thursday at 19:00 Asia/Riyadh from 2026-12-28
-  (k = number of Mondays+Thursdays from 2026-12-28 up to that day, 0-based; video = long.order[k % len]).
+  (k = number of Mondays+Thursdays from 2026-12-28 up to that day, 0-based; video = long.order[k]; no repeat: stop after the last).
   youtubeData {"type":"video","privacy":"public","madeForKids":false,"isAiGeneratedContent":true,"category":"EDUCATION",
   "title": title,"tags": tags}, text = description, media = raw URL of file, videoThumbnailUrl = raw URL of thumb
   (if Metricool rejects the thumbnail, send the post again once without it).
-- Already scheduled by hand: Shorts m = 0..8 (2026-12-27 → 2026-12-29) and long k = 0, 1 (2026-12-28, 2026-12-31).
+- Already scheduled by hand: Shorts m = 0..8 (2026-12-27 → 2026-12-29), the 3 posted_first on 2026-12-26, and long k = 0, 1 (2026-12-28, 2026-12-31).
 - Same safety rules: never a past slot, never two posts in one slot (check existing YouTube posts first), never music.
