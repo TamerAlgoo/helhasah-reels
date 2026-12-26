@@ -17,3 +17,18 @@
   To put a new reel on a chosen day: swap it into a regular-Short slot that is not scheduled yet and append the old one to the end.
   New reels later: append at the end only (never insert before a slot already scheduled).
 - No background music, ever (do not set audioConfiguration).
+
+# YouTube (same Metricool brand 9169529, YouTube channel connected; asked 2026-12-26)
+- Shorts: 3 a day at 13:00, 17:00, 21:00 Asia/Riyadh from 2026-12-27. Slot m = (days since 2026-12-27) * 3 + slot position
+  (0 = 13:00, 1 = 17:00, 2 = 21:00); video = reels.json order[m % len(order)] (same order and files as Instagram).
+  Post: providers youtube, youtubeData {"type":"short","privacy":"public","madeForKids":false,"isAiGeneratedContent":true,
+  "category":"HOWTO_STYLE","title": <first caption line, max 92 chars> + " #Shorts","tags":[hashtags without #]},
+  text = the caption without "#reels", plus "#Shorts". Product reels: put their `first_comment` line in the text (YouTube has no first comment here).
+  From cycle 1 on, rewrite the title's hook like on Instagram. autoPublish true, draft false, media = the raw URL of the file.
+- Long videos: `youtube.json` → long.order, one every Monday and Thursday at 19:00 Asia/Riyadh from 2026-12-28
+  (k = number of Mondays+Thursdays from 2026-12-28 up to that day, 0-based; video = long.order[k % len]).
+  youtubeData {"type":"video","privacy":"public","madeForKids":false,"isAiGeneratedContent":true,"category":"EDUCATION",
+  "title": title,"tags": tags}, text = description, media = raw URL of file, videoThumbnailUrl = raw URL of thumb
+  (if Metricool rejects the thumbnail, send the post again once without it).
+- Already scheduled by hand: Shorts m = 0..8 (2026-12-27 → 2026-12-29) and long k = 0, 1 (2026-12-28, 2026-12-31).
+- Same safety rules: never a past slot, never two posts in one slot (check existing YouTube posts first), never music.
