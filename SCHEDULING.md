@@ -39,3 +39,8 @@
 - promo-sara-goals, promo-khalid-salary, promo-faisal-ramadan: appended to reels.json (Instagram cycles them like the rest; they carry
   first_comment with the Gumroad link). Posted early by hand off the slot grid: Instagram 19:30 and YouTube 10:00 on 2026-12-28/29/30.
   They are in youtube.json shorts.posted_first, so the YouTube sequence skips them. On YouTube put `yt_link` in the description text.
+
+# Planner promo REPEATS (asked 2026-12-27: reach as many buyers as possible)
+- Off the grid, so no slot clashes: Instagram 19:30 and YouTube 11:00 (the user's own posts sit at 10:00). Each repeat has a new first
+  caption line. Faisal's video has a "days left to Ramadan" counter, so each date uses its own file reels/promo-faisal-ramadan-d<N>.mp4
+  (N = days from the posting date to 2027-02-08, 1 Ramadan 1448 Umm al-Qura). The scheduled task must NOT add more of these.
