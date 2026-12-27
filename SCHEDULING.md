@@ -34,3 +34,8 @@
   (if Metricool rejects the thumbnail, send the post again once without it).
 - Already scheduled by hand: Shorts m = 0..8 (2026-12-27 → 2026-12-29), the 3 posted_first on 2026-12-26, and long k = 0, 1 (2026-12-28, 2026-12-31).
 - Same safety rules: never a past slot, never two posts in one slot (check existing YouTube posts first), never music.
+
+# Planner promos (Gumroad «مخطط ٢٠٢٧», added 2026-12-27)
+- promo-sara-goals, promo-khalid-salary, promo-faisal-ramadan: appended to reels.json (Instagram cycles them like the rest; they carry
+  first_comment with the Gumroad link). Posted early by hand off the slot grid: Instagram 19:30 and YouTube 10:00 on 2026-12-28/29/30.
+  They are in youtube.json shorts.posted_first, so the YouTube sequence skips them. On YouTube put `yt_link` in the description text.
