@@ -44,3 +44,5 @@
 - Off the grid, so no slot clashes: Instagram 19:30 and YouTube 11:00 (the user's own posts sit at 10:00). Each repeat has a new first
   caption line. Faisal's video has a "days left to Ramadan" counter, so each date uses its own file reels/promo-faisal-ramadan-d<N>.mp4
   (N = days from the posting date to 2027-02-08, 1 Ramadan 1448 Umm al-Qura). The scheduled task must NOT add more of these.
+- Metricool limit: 200 scheduled posts per calendar month. January 2027 is full (bulk fill 2026-12-27). Repeats that did not fit moved
+  to 2027-02-01..06. Plan new posts with this cap in mind (leave room in each month).
