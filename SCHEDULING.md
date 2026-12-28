@@ -46,3 +46,10 @@
   (N = days from the posting date to 2027-02-08, 1 Ramadan 1448 Umm al-Qura). The scheduled task must NOT add more of these.
 - Metricool limit: 200 scheduled posts per calendar month. January 2027 is full (bulk fill 2026-12-27). Repeats that did not fit moved
   to 2027-02-01..06. Plan new posts with this cap in mind (leave room in each month).
+
+# From 2027-02-01: 4 regular reels a day + a daily planner ad (user's choice 2026-12-28, Metricool cap 200 posts/month)
+- Instagram regular slots become 09:00, 12:00, 15:00, 18:00 (21:00 dropped). Slot index n keeps counting: up to 2027-01-31 there are
+  5 slots a day from 2026-12-23 (n = 0..199), from 2027-02-01 4 a day (n = 200 + 4*(days since 2027-02-01) + slot position).
+  reel = order[n % len(order)] as before.
+- Daily ad: promo_daily.json lists every post (Instagram 19:30, YouTube 11:00) to 2027-03-31, with the user's own voice (files *-v3.mp4).
+  After Ramadan starts (2027-02-08) only Sara/Khalid rotate (Faisal's video counts down to Ramadan).
