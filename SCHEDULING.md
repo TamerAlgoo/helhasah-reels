@@ -53,3 +53,6 @@
   reel = order[n % len(order)] as before.
 - Daily ad: promo_daily.json lists every post (Instagram 19:30, YouTube 11:00) to 2027-03-31, with the user's own voice (files *-v3.mp4).
   After Ramadan starts (2027-02-08) only Sara/Khalid rotate (Faisal's video counts down to Ramadan).
+- 2026-12-29 Claude content kit ads (Gumroad https://malycraft6.gumroad.com/l/axpkzh): reels/kit-*-v2.mp4 (user's voice + SFX).
+  In promo_daily.json from 2027-02-06 every other non-Faisal date uses a kit ad (noura → aziz → reem) in the same IG 19:30 / YT 11:00 slots,
+  so the number of posts does not change (Metricool 200/month cap). Dec 31 posts switched to kit-noura by hand.

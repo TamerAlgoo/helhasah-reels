@@ -1,5 +1,5 @@
 {
- "_note": "Daily planner ad (user asked 2026-12-28): IG 19:30 + YT 11:00, rotating 3 promos with the user's voice. Created by the scheduled task; skip any (date, network) that already has a 19:30 IG / 11:00 YT promo.",
+ "_note": "Daily planner ad (user asked 2026-12-28): IG 19:30 + YT 11:00, rotating 3 promos with the user's voice. Created by the scheduled task; skip any (date, network) that already has a 19:30 IG / 11:00 YT promo. From 2027-02-06 every other non-Faisal date carries the Claude content kit ads (kit-*-v2, user's voice + SFX, link https://malycraft6.gumroad.com/l/axpkzh).",
  "posts": [
   {
    "date": "2026-12-31",
@@ -2137,8 +2137,8 @@
   {
    "date": "2027-02-06",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-noura",
+   "file": "kit-noura-editing-v2.mp4",
    "info": {
     "providers": [
      {
@@ -2151,10 +2151,10 @@
      "dateTime": "2027-02-06T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "أهدافك لسا في راسك؟ اكتبها قبل لا تضيع\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة\n\nقصة تمثيلية: نورة عندها أفكار حلوة، بس المونتاج كان ياخذ يومها كله. لين صارت تكتب الفكرة لكلود، وهو يطلع السكربت والصوت والفيديو والثمنيل. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-noura-editing-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -2269,8 +2269,8 @@
   {
    "date": "2027-02-08",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -2283,10 +2283,10 @@
      "dateTime": "2027-02-08T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "الحماس يروح… والخطة تبقى\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -2298,8 +2298,8 @@
   {
    "date": "2027-02-08",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -2312,21 +2312,22 @@
      "dateTime": "2027-02-08T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "راتبك يخلص قبل آخر الشهر؟ جرّب هالتحدي\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "youtubeData": {
-     "title": "راتبك يخلص قبل آخر الشهر؟ جرّب هالتحدي #Shorts",
+     "title": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -2401,8 +2402,8 @@
   {
    "date": "2027-02-10",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -2415,10 +2416,10 @@
      "dateTime": "2027-02-10T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "ليش أهدافك توقف بعد أسبوعين؟\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط في البايو وأول تعليق. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -2430,8 +2431,8 @@
   {
    "date": "2027-02-10",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -2444,21 +2445,22 @@
      "dateTime": "2027-02-10T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "تقول الشهر الجاي بادخر… وما يجي أبد؟\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط تحت 👇 «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "youtubeData": {
-     "title": "تقول الشهر الجاي بادخر… وما يجي أبد؟ #Shorts",
+     "title": "قناتها عليها مشاهدات… بس ولا ريال دخل #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -2533,8 +2535,8 @@
   {
    "date": "2027-02-12",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-noura",
+   "file": "kit-noura-editing-v2.mp4",
    "info": {
     "providers": [
      {
@@ -2547,10 +2549,10 @@
      "dateTime": "2027-02-12T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "أهدافك لسا في راسك؟ اكتبها قبل لا تضيع\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة\n\nقصة تمثيلية: نورة عندها أفكار حلوة، بس المونتاج كان ياخذ يومها كله. لين صارت تكتب الفكرة لكلود، وهو يطلع السكربت والصوت والفيديو والثمنيل. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-noura-editing-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -2562,8 +2564,8 @@
   {
    "date": "2027-02-12",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-noura",
+   "file": "kit-noura-editing-v2.mp4",
    "info": {
     "providers": [
      {
@@ -2576,21 +2578,22 @@
      "dateTime": "2027-02-12T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "ما تغير راتبه… تغيرت طريقته\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة\n\nقصة تمثيلية: نورة عندها أفكار حلوة، بس المونتاج كان ياخذ يومها كله. لين صارت تكتب الفكرة لكلود، وهو يطلع السكربت والصوت والفيديو والثمنيل. «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-noura-editing-v2.mp4"
     ],
     "youtubeData": {
-     "title": "ما تغير راتبه… تغيرت طريقته #Shorts",
+     "title": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -2665,8 +2668,8 @@
   {
    "date": "2027-02-14",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -2679,10 +2682,10 @@
      "dateTime": "2027-02-14T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "٣ مهام كل أحد غيرت سنتها\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -2694,8 +2697,8 @@
   {
    "date": "2027-02-14",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -2708,21 +2711,22 @@
      "dateTime": "2027-02-14T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "راتبه كان يخلص يوم ٢٠… لين جرّب تحدي المربعات\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "youtubeData": {
-     "title": "راتبه كان يخلص يوم ٢٠… لين جرّب تحدي المربعات #Shorts",
+     "title": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -2797,8 +2801,8 @@
   {
    "date": "2027-02-16",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -2811,10 +2815,10 @@
      "dateTime": "2027-02-16T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "كانت تكتب ١٠ أهداف كل يناير… وتنساها في فبراير\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط في البايو وأول تعليق. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -2826,8 +2830,8 @@
   {
    "date": "2027-02-16",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -2840,21 +2844,22 @@
      "dateTime": "2027-02-16T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "٥٢ مربع… ٥٢ أسبوع ادخار\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط تحت 👇 «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "youtubeData": {
-     "title": "٥٢ مربع… ٥٢ أسبوع ادخار #Shorts",
+     "title": "قناتها عليها مشاهدات… بس ولا ريال دخل #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -2929,8 +2934,8 @@
   {
    "date": "2027-02-18",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-noura",
+   "file": "kit-noura-editing-v2.mp4",
    "info": {
     "providers": [
      {
@@ -2943,10 +2948,10 @@
      "dateTime": "2027-02-18T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "الحماس يروح… والخطة تبقى\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة\n\nقصة تمثيلية: نورة عندها أفكار حلوة، بس المونتاج كان ياخذ يومها كله. لين صارت تكتب الفكرة لكلود، وهو يطلع السكربت والصوت والفيديو والثمنيل. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-noura-editing-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -2958,8 +2963,8 @@
   {
    "date": "2027-02-18",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-noura",
+   "file": "kit-noura-editing-v2.mp4",
    "info": {
     "providers": [
      {
@@ -2972,21 +2977,22 @@
      "dateTime": "2027-02-18T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "راتبك يخلص قبل آخر الشهر؟ جرّب هالتحدي\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة\n\nقصة تمثيلية: نورة عندها أفكار حلوة، بس المونتاج كان ياخذ يومها كله. لين صارت تكتب الفكرة لكلود، وهو يطلع السكربت والصوت والفيديو والثمنيل. «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-noura-editing-v2.mp4"
     ],
     "youtubeData": {
-     "title": "راتبك يخلص قبل آخر الشهر؟ جرّب هالتحدي #Shorts",
+     "title": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -3061,8 +3067,8 @@
   {
    "date": "2027-02-20",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -3075,10 +3081,10 @@
      "dateTime": "2027-02-20T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "ليش أهدافك توقف بعد أسبوعين؟\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -3090,8 +3096,8 @@
   {
    "date": "2027-02-20",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -3104,21 +3110,22 @@
      "dateTime": "2027-02-20T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "تقول الشهر الجاي بادخر… وما يجي أبد؟\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "youtubeData": {
-     "title": "تقول الشهر الجاي بادخر… وما يجي أبد؟ #Shorts",
+     "title": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -3193,8 +3200,8 @@
   {
    "date": "2027-02-22",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -3207,10 +3214,10 @@
      "dateTime": "2027-02-22T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "أهدافك لسا في راسك؟ اكتبها قبل لا تضيع\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط في البايو وأول تعليق. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -3222,8 +3229,8 @@
   {
    "date": "2027-02-22",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -3236,21 +3243,22 @@
      "dateTime": "2027-02-22T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "ما تغير راتبه… تغيرت طريقته\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط تحت 👇 «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "youtubeData": {
-     "title": "ما تغير راتبه… تغيرت طريقته #Shorts",
+     "title": "قناتها عليها مشاهدات… بس ولا ريال دخل #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -3325,8 +3333,8 @@
   {
    "date": "2027-02-24",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-noura",
+   "file": "kit-noura-editing-v2.mp4",
    "info": {
     "providers": [
      {
@@ -3339,10 +3347,10 @@
      "dateTime": "2027-02-24T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "٣ مهام كل أحد غيرت سنتها\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة\n\nقصة تمثيلية: نورة عندها أفكار حلوة، بس المونتاج كان ياخذ يومها كله. لين صارت تكتب الفكرة لكلود، وهو يطلع السكربت والصوت والفيديو والثمنيل. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-noura-editing-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -3354,8 +3362,8 @@
   {
    "date": "2027-02-24",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-noura",
+   "file": "kit-noura-editing-v2.mp4",
    "info": {
     "providers": [
      {
@@ -3368,21 +3376,22 @@
      "dateTime": "2027-02-24T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "راتبه كان يخلص يوم ٢٠… لين جرّب تحدي المربعات\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة\n\nقصة تمثيلية: نورة عندها أفكار حلوة، بس المونتاج كان ياخذ يومها كله. لين صارت تكتب الفكرة لكلود، وهو يطلع السكربت والصوت والفيديو والثمنيل. «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-noura-editing-v2.mp4"
     ],
     "youtubeData": {
-     "title": "راتبه كان يخلص يوم ٢٠… لين جرّب تحدي المربعات #Shorts",
+     "title": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -3457,8 +3466,8 @@
   {
    "date": "2027-02-26",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -3471,10 +3480,10 @@
      "dateTime": "2027-02-26T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "كانت تكتب ١٠ أهداف كل يناير… وتنساها في فبراير\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -3486,8 +3495,8 @@
   {
    "date": "2027-02-26",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -3500,21 +3509,22 @@
      "dateTime": "2027-02-26T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "٥٢ مربع… ٥٢ أسبوع ادخار\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "youtubeData": {
-     "title": "٥٢ مربع… ٥٢ أسبوع ادخار #Shorts",
+     "title": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -3589,8 +3599,8 @@
   {
    "date": "2027-02-28",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -3603,10 +3613,10 @@
      "dateTime": "2027-02-28T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "الحماس يروح… والخطة تبقى\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط في البايو وأول تعليق. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -3618,8 +3628,8 @@
   {
    "date": "2027-02-28",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -3632,21 +3642,22 @@
      "dateTime": "2027-02-28T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "راتبك يخلص قبل آخر الشهر؟ جرّب هالتحدي\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط تحت 👇 «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "youtubeData": {
-     "title": "راتبك يخلص قبل آخر الشهر؟ جرّب هالتحدي #Shorts",
+     "title": "قناتها عليها مشاهدات… بس ولا ريال دخل #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -3721,8 +3732,8 @@
   {
    "date": "2027-03-02",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-noura",
+   "file": "kit-noura-editing-v2.mp4",
    "info": {
     "providers": [
      {
@@ -3735,10 +3746,10 @@
      "dateTime": "2027-03-02T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "ليش أهدافك توقف بعد أسبوعين؟\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة\n\nقصة تمثيلية: نورة عندها أفكار حلوة، بس المونتاج كان ياخذ يومها كله. لين صارت تكتب الفكرة لكلود، وهو يطلع السكربت والصوت والفيديو والثمنيل. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-noura-editing-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -3750,8 +3761,8 @@
   {
    "date": "2027-03-02",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-noura",
+   "file": "kit-noura-editing-v2.mp4",
    "info": {
     "providers": [
      {
@@ -3764,21 +3775,22 @@
      "dateTime": "2027-03-02T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "تقول الشهر الجاي بادخر… وما يجي أبد؟\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة\n\nقصة تمثيلية: نورة عندها أفكار حلوة، بس المونتاج كان ياخذ يومها كله. لين صارت تكتب الفكرة لكلود، وهو يطلع السكربت والصوت والفيديو والثمنيل. «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-noura-editing-v2.mp4"
     ],
     "youtubeData": {
-     "title": "تقول الشهر الجاي بادخر… وما يجي أبد؟ #Shorts",
+     "title": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -3853,8 +3865,8 @@
   {
    "date": "2027-03-04",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -3867,10 +3879,10 @@
      "dateTime": "2027-03-04T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "أهدافك لسا في راسك؟ اكتبها قبل لا تضيع\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -3882,8 +3894,8 @@
   {
    "date": "2027-03-04",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -3896,21 +3908,22 @@
      "dateTime": "2027-03-04T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "ما تغير راتبه… تغيرت طريقته\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "youtubeData": {
-     "title": "ما تغير راتبه… تغيرت طريقته #Shorts",
+     "title": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -3985,8 +3998,8 @@
   {
    "date": "2027-03-06",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -3999,10 +4012,10 @@
      "dateTime": "2027-03-06T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "٣ مهام كل أحد غيرت سنتها\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط في البايو وأول تعليق. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -4014,8 +4027,8 @@
   {
    "date": "2027-03-06",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -4028,21 +4041,22 @@
      "dateTime": "2027-03-06T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "راتبه كان يخلص يوم ٢٠… لين جرّب تحدي المربعات\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط تحت 👇 «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "youtubeData": {
-     "title": "راتبه كان يخلص يوم ٢٠… لين جرّب تحدي المربعات #Shorts",
+     "title": "قناتها عليها مشاهدات… بس ولا ريال دخل #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -4117,8 +4131,8 @@
   {
    "date": "2027-03-08",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-noura",
+   "file": "kit-noura-editing-v2.mp4",
    "info": {
     "providers": [
      {
@@ -4131,10 +4145,10 @@
      "dateTime": "2027-03-08T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "كانت تكتب ١٠ أهداف كل يناير… وتنساها في فبراير\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة\n\nقصة تمثيلية: نورة عندها أفكار حلوة، بس المونتاج كان ياخذ يومها كله. لين صارت تكتب الفكرة لكلود، وهو يطلع السكربت والصوت والفيديو والثمنيل. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-noura-editing-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -4146,8 +4160,8 @@
   {
    "date": "2027-03-08",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-noura",
+   "file": "kit-noura-editing-v2.mp4",
    "info": {
     "providers": [
      {
@@ -4160,21 +4174,22 @@
      "dateTime": "2027-03-08T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "٥٢ مربع… ٥٢ أسبوع ادخار\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة\n\nقصة تمثيلية: نورة عندها أفكار حلوة، بس المونتاج كان ياخذ يومها كله. لين صارت تكتب الفكرة لكلود، وهو يطلع السكربت والصوت والفيديو والثمنيل. «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-noura-editing-v2.mp4"
     ],
     "youtubeData": {
-     "title": "٥٢ مربع… ٥٢ أسبوع ادخار #Shorts",
+     "title": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -4249,8 +4264,8 @@
   {
    "date": "2027-03-10",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -4263,10 +4278,10 @@
      "dateTime": "2027-03-10T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "الحماس يروح… والخطة تبقى\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -4278,8 +4293,8 @@
   {
    "date": "2027-03-10",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -4292,21 +4307,22 @@
      "dateTime": "2027-03-10T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "راتبك يخلص قبل آخر الشهر؟ جرّب هالتحدي\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "youtubeData": {
-     "title": "راتبك يخلص قبل آخر الشهر؟ جرّب هالتحدي #Shorts",
+     "title": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -4381,8 +4397,8 @@
   {
    "date": "2027-03-12",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -4395,10 +4411,10 @@
      "dateTime": "2027-03-12T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "ليش أهدافك توقف بعد أسبوعين؟\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط في البايو وأول تعليق. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -4410,8 +4426,8 @@
   {
    "date": "2027-03-12",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -4424,21 +4440,22 @@
      "dateTime": "2027-03-12T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "تقول الشهر الجاي بادخر… وما يجي أبد؟\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط تحت 👇 «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "youtubeData": {
-     "title": "تقول الشهر الجاي بادخر… وما يجي أبد؟ #Shorts",
+     "title": "قناتها عليها مشاهدات… بس ولا ريال دخل #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -4513,8 +4530,8 @@
   {
    "date": "2027-03-14",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-noura",
+   "file": "kit-noura-editing-v2.mp4",
    "info": {
     "providers": [
      {
@@ -4527,10 +4544,10 @@
      "dateTime": "2027-03-14T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "أهدافك لسا في راسك؟ اكتبها قبل لا تضيع\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة\n\nقصة تمثيلية: نورة عندها أفكار حلوة، بس المونتاج كان ياخذ يومها كله. لين صارت تكتب الفكرة لكلود، وهو يطلع السكربت والصوت والفيديو والثمنيل. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-noura-editing-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -4542,8 +4559,8 @@
   {
    "date": "2027-03-14",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-noura",
+   "file": "kit-noura-editing-v2.mp4",
    "info": {
     "providers": [
      {
@@ -4556,21 +4573,22 @@
      "dateTime": "2027-03-14T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "ما تغير راتبه… تغيرت طريقته\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة\n\nقصة تمثيلية: نورة عندها أفكار حلوة، بس المونتاج كان ياخذ يومها كله. لين صارت تكتب الفكرة لكلود، وهو يطلع السكربت والصوت والفيديو والثمنيل. «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-noura-editing-v2.mp4"
     ],
     "youtubeData": {
-     "title": "ما تغير راتبه… تغيرت طريقته #Shorts",
+     "title": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -4645,8 +4663,8 @@
   {
    "date": "2027-03-16",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -4659,10 +4677,10 @@
      "dateTime": "2027-03-16T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "٣ مهام كل أحد غيرت سنتها\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -4674,8 +4692,8 @@
   {
    "date": "2027-03-16",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -4688,21 +4706,22 @@
      "dateTime": "2027-03-16T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "راتبه كان يخلص يوم ٢٠… لين جرّب تحدي المربعات\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "youtubeData": {
-     "title": "راتبه كان يخلص يوم ٢٠… لين جرّب تحدي المربعات #Shorts",
+     "title": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -4777,8 +4796,8 @@
   {
    "date": "2027-03-18",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -4791,10 +4810,10 @@
      "dateTime": "2027-03-18T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "كانت تكتب ١٠ أهداف كل يناير… وتنساها في فبراير\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط في البايو وأول تعليق. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -4806,8 +4825,8 @@
   {
    "date": "2027-03-18",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -4820,21 +4839,22 @@
      "dateTime": "2027-03-18T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "٥٢ مربع… ٥٢ أسبوع ادخار\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط تحت 👇 «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "youtubeData": {
-     "title": "٥٢ مربع… ٥٢ أسبوع ادخار #Shorts",
+     "title": "قناتها عليها مشاهدات… بس ولا ريال دخل #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -4909,8 +4929,8 @@
   {
    "date": "2027-03-20",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-noura",
+   "file": "kit-noura-editing-v2.mp4",
    "info": {
     "providers": [
      {
@@ -4923,10 +4943,10 @@
      "dateTime": "2027-03-20T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "الحماس يروح… والخطة تبقى\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة\n\nقصة تمثيلية: نورة عندها أفكار حلوة، بس المونتاج كان ياخذ يومها كله. لين صارت تكتب الفكرة لكلود، وهو يطلع السكربت والصوت والفيديو والثمنيل. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-noura-editing-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -4938,8 +4958,8 @@
   {
    "date": "2027-03-20",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-noura",
+   "file": "kit-noura-editing-v2.mp4",
    "info": {
     "providers": [
      {
@@ -4952,21 +4972,22 @@
      "dateTime": "2027-03-20T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "راتبك يخلص قبل آخر الشهر؟ جرّب هالتحدي\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة\n\nقصة تمثيلية: نورة عندها أفكار حلوة، بس المونتاج كان ياخذ يومها كله. لين صارت تكتب الفكرة لكلود، وهو يطلع السكربت والصوت والفيديو والثمنيل. «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-noura-editing-v2.mp4"
     ],
     "youtubeData": {
-     "title": "راتبك يخلص قبل آخر الشهر؟ جرّب هالتحدي #Shorts",
+     "title": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -5041,8 +5062,8 @@
   {
    "date": "2027-03-22",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -5055,10 +5076,10 @@
      "dateTime": "2027-03-22T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "ليش أهدافك توقف بعد أسبوعين؟\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -5070,8 +5091,8 @@
   {
    "date": "2027-03-22",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -5084,21 +5105,22 @@
      "dateTime": "2027-03-22T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "تقول الشهر الجاي بادخر… وما يجي أبد؟\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "youtubeData": {
-     "title": "تقول الشهر الجاي بادخر… وما يجي أبد؟ #Shorts",
+     "title": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -5173,8 +5195,8 @@
   {
    "date": "2027-03-24",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -5187,10 +5209,10 @@
      "dateTime": "2027-03-24T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "أهدافك لسا في راسك؟ اكتبها قبل لا تضيع\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط في البايو وأول تعليق. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -5202,8 +5224,8 @@
   {
    "date": "2027-03-24",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -5216,21 +5238,22 @@
      "dateTime": "2027-03-24T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "ما تغير راتبه… تغيرت طريقته\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط تحت 👇 «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "youtubeData": {
-     "title": "ما تغير راتبه… تغيرت طريقته #Shorts",
+     "title": "قناتها عليها مشاهدات… بس ولا ريال دخل #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -5305,8 +5328,8 @@
   {
    "date": "2027-03-26",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-noura",
+   "file": "kit-noura-editing-v2.mp4",
    "info": {
     "providers": [
      {
@@ -5319,10 +5342,10 @@
      "dateTime": "2027-03-26T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "٣ مهام كل أحد غيرت سنتها\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة\n\nقصة تمثيلية: نورة عندها أفكار حلوة، بس المونتاج كان ياخذ يومها كله. لين صارت تكتب الفكرة لكلود، وهو يطلع السكربت والصوت والفيديو والثمنيل. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-noura-editing-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -5334,8 +5357,8 @@
   {
    "date": "2027-03-26",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-noura",
+   "file": "kit-noura-editing-v2.mp4",
    "info": {
     "providers": [
      {
@@ -5348,21 +5371,22 @@
      "dateTime": "2027-03-26T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "راتبه كان يخلص يوم ٢٠… لين جرّب تحدي المربعات\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة\n\nقصة تمثيلية: نورة عندها أفكار حلوة، بس المونتاج كان ياخذ يومها كله. لين صارت تكتب الفكرة لكلود، وهو يطلع السكربت والصوت والفيديو والثمنيل. «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-noura-editing-v2.mp4"
     ],
     "youtubeData": {
-     "title": "راتبه كان يخلص يوم ٢٠… لين جرّب تحدي المربعات #Shorts",
+     "title": "كانت تقضي ٣ ساعات على مونتاج مقطع واحد… وتركت القناة #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -5437,8 +5461,8 @@
   {
    "date": "2027-03-28",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -5451,10 +5475,10 @@
      "dateTime": "2027-03-28T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "كانت تكتب ١٠ أهداف كل يناير… وتنساها في فبراير\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -5466,8 +5490,8 @@
   {
    "date": "2027-03-28",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-aziz",
+   "file": "kit-aziz-camera-v2.mp4",
    "info": {
     "providers": [
      {
@@ -5480,21 +5504,22 @@
      "dateTime": "2027-03-28T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "٥٢ مربع… ٥٢ أسبوع ادخار\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته\n\nقصة تمثيلية: عبدالعزيز كل سنة يقول «بفتح قناة» وما يفتحها لأنه ما يبي يطلع بوجهه. لين عرف إن القناة ممكن تكون بدون وجه، بصوت مجاني وموشن جرافيك. «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-aziz-camera-v2.mp4"
     ],
     "youtubeData": {
-     "title": "٥٢ مربع… ٥٢ أسبوع ادخار #Shorts",
+     "title": "يبي قناة… بس يستحي من الكاميرا وما يحب صوته #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
@@ -5569,8 +5594,8 @@
   {
    "date": "2027-03-30",
    "network": "instagram",
-   "video": "sara",
-   "file": "promo-sara-goals-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -5583,10 +5608,10 @@
      "dateTime": "2027-03-30T19:30:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "الحماس يروح… والخطة تبقى\n\nقصة تمثيلية: سارة ما كانت كسولة… كانت أهدافها في راسها بس. لين صارت تكتبها وتقسمها لخطوات، وتراجعها كل أحد. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط في البايو وأول تعليق.\n\n#مخطط_2027 #أهداف_2027 #تخطيط #ببساطة #reels",
-    "firstCommentText": "🔗 مخطط ٢٠٢٧ بالعربي (ميلادي + هجري): https://malycraft6.gumroad.com/l/planner-2027-ar",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط في البايو وأول تعليق. «حقيبة صانع المحتوى بـ Claude»، الرابط في البايو وأول تعليق.\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة #reels",
+    "firstCommentText": "🔗 حقيبة صانع المحتوى بـ Claude: https://malycraft6.gumroad.com/l/axpkzh",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-sara-goals-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "instagramData": {
      "type": "REEL",
@@ -5598,8 +5623,8 @@
   {
    "date": "2027-03-30",
    "network": "youtube",
-   "video": "khalid",
-   "file": "promo-khalid-salary-v3.mp4",
+   "video": "kit-reem",
+   "file": "kit-reem-product-v2.mp4",
    "info": {
     "providers": [
      {
@@ -5612,21 +5637,22 @@
      "dateTime": "2027-03-30T11:00:00",
      "timezone": "Asia/Riyadh"
     },
-    "text": "راتبك يخلص قبل آخر الشهر؟ جرّب هالتحدي\n\nقصة تمثيلية: خالد كل شهر يقول «الشهر الجاي بادخر». لين بدأ تحدي ٥٢ أسبوع وميزانية أول كل شهر. «مخطط ٢٠٢٧» بالعربي، ميلادي وهجري. الرابط تحت 👇\n\n#مخطط_2027 #ادخار #راتب #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/planner-2027-ar #Shorts",
+    "text": "قناتها عليها مشاهدات… بس ولا ريال دخل\n\nقصة تمثيلية: ريم تنزل كل يوم وعليها مشاهدات، بس ما تعرف كيف تحولها لدخل. لين سوت أول منتج رقمي بمهارة صفحة المنتج، وحطت الرابط تحت 👇 «حقيبة صانع المحتوى بـ Claude»، الرابط تحت 👇\n\n#صناعة_محتوى #ذكاء_اصطناعي #Claude #مونتاج #ببساطة\n\n🔗 https://malycraft6.gumroad.com/l/axpkzh #Shorts",
     "media": [
-     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/promo-khalid-salary-v3.mp4"
+     "https://raw.githubusercontent.com/TamerAlgoo/helhasah-reels/main/reels/kit-reem-product-v2.mp4"
     ],
     "youtubeData": {
-     "title": "راتبك يخلص قبل آخر الشهر؟ جرّب هالتحدي #Shorts",
+     "title": "قناتها عليها مشاهدات… بس ولا ريال دخل #Shorts",
      "type": "short",
      "privacy": "public",
      "madeForKids": false,
      "isAiGeneratedContent": true,
      "category": "HOWTO_STYLE",
      "tags": [
-      "مخطط_2027",
-      "ادخار",
-      "راتب",
+      "صناعة_محتوى",
+      "ذكاء_اصطناعي",
+      "Claude",
+      "مونتاج",
       "ببساطة"
      ]
     }
